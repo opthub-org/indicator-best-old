@@ -1,2 +1,2 @@
 -r requirements.txt
-docker >= 4.0
+docker >= 7.1.0
